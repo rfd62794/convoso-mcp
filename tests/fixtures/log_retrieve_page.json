@@ -1,0 +1,60 @@
+{
+ "offset": 0,
+ "limit": 3,
+ "total_found": 3,
+ "results": [
+  {
+   "id": "900001",
+   "lead_id": "7001",
+   "list_id": "5001",
+   "campaign_id": "1001",
+   "user": "Agent Alpha",
+   "user_id": "2001",
+   "phone_number": "2125550101",
+   "number_dialed": "2125550101",
+   "status": "SALE",
+   "call_length": "312",
+   "call_date": "2030-01-14 10:07:00",
+   "call_type": "OUTBOUND",
+   "recording": [
+    {
+     "src": "https://recordings.example.com/r/1.mp3",
+     "type": "mp3",
+     "recording_id": "rec1",
+     "filename": "r1.mp3",
+     "public_url": "https://recordings.example.com/p/1.mp3"
+    }
+   ]
+  },
+  {
+   "id": "900002",
+   "lead_id": "7002",
+   "list_id": "5001",
+   "campaign_id": "1001",
+   "user": "Agent Bravo",
+   "user_id": "2002",
+   "phone_number": "2125550102",
+   "number_dialed": "2125550102",
+   "status": "NA",
+   "call_length": "0",
+   "call_date": "2030-01-14 11:14:00",
+   "call_type": "OUTBOUND",
+   "recording": []
+  },
+  {
+   "id": "900003",
+   "lead_id": "7003",
+   "list_id": "5002",
+   "campaign_id": "1002",
+   "user": "Agent Alpha",
+   "user_id": "2001",
+   "phone_number": "2125550103",
+   "number_dialed": "2125550103",
+   "status": "AM",
+   "call_length": "18",
+   "call_date": "2030-01-14 12:21:00",
+   "call_type": "INBOUND",
+   "recording": []
+  }
+ ]
+}

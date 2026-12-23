@@ -1,0 +1,29 @@
+{
+ "offset": 0,
+ "limit": 10,
+ "total": 1,
+ "results": [
+  {
+   "id": "7001",
+   "created_at": "2030-01-02 10:00:00",
+   "modified_at": "2030-01-14 09:06:00",
+   "first_name": "Pat",
+   "last_name": "Example",
+   "email": "pat@example.com",
+   "status": "SALE",
+   "owner_id": "2001",
+   "source_id": "1",
+   "list_id": "5001",
+   "phone_number": "2125550101",
+   "alt_phone_1": "",
+   "city": "Springfield",
+   "state": "NY",
+   "postal_code": "10001",
+   "country": "US",
+   "gender": "",
+   "date_of_birth": "",
+   "carrier_name": "Sample Wireless",
+   "carrier_type": "mobile"
+  }
+ ]
+}

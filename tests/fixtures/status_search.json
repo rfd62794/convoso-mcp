@@ -1,0 +1,30 @@
+{
+ "data": [
+  {
+   "status": "SALE",
+   "name": "Sale Made",
+   "final": "Y",
+   "reached": "Y",
+   "success": "Y",
+   "dnc": "N",
+   "callback": "N",
+   "contact": "Y",
+   "voicemail": "N",
+   "workflow_disposition_event_option": "",
+   "custom_status": false,
+   "hex_color": "#00aa00"
+  },
+  {
+   "status": "AM",
+   "name": "Answering Machine",
+   "final": "N",
+   "reached": "N",
+   "success": "N",
+   "dnc": "N",
+   "callback": "N",
+   "contact": "N",
+   "voicemail": "Y",
+   "custom_status": false
+  }
+ ]
+}

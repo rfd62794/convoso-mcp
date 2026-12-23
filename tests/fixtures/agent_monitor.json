@@ -1,0 +1,43 @@
+{
+ "agents": [
+  {
+   "user_id": "2001",
+   "user_full_name": "Agent Alpha",
+   "campaign_id": "1001",
+   "campaign_name": "Sample Solar Outbound",
+   "queue_id": "",
+   "queue_name": "",
+   "status": "INCALL",
+   "status_label": "In Call",
+   "status_time_sec": 95,
+   "status_time_mmss": "01:35",
+   "calls_today": 42,
+   "extension": "8001",
+   "connection_type": "softphone"
+  },
+  {
+   "user_id": "2002",
+   "user_full_name": "Agent Bravo",
+   "campaign_id": "1001",
+   "campaign_name": "Sample Solar Outbound",
+   "status": "PAUSED",
+   "status_label": "Paused",
+   "status_time_sec": 300,
+   "status_time_mmss": "05:00",
+   "calls_today": 17
+  }
+ ],
+ "call_data": {
+  "total_calls": 59,
+  "answered": 20,
+  "dropped": 1
+ },
+ "queue_dialable_leads": 340,
+ "queue_calls_today": 59,
+ "queue_dropped": 1,
+ "queue_answered": 20,
+ "agent_total": 2,
+ "agent_incall": 1,
+ "agent_ready": 0,
+ "agent_paused": 1
+}

@@ -1,0 +1,34 @@
+{
+ "data": [
+  {
+   "id": "1001",
+   "name": "Sample Solar Outbound",
+   "status": "Y",
+   "last_call_date": {
+    "date": "2030-01-14 17:02:11.000000",
+    "timezone_type": 3,
+    "timezone": "America/New_York"
+   }
+  },
+  {
+   "id": "1002",
+   "name": "Sample Medicare Inbound",
+   "status": "Y",
+   "last_call_date": {
+    "date": "2030-01-14 16:40:09.000000",
+    "timezone_type": 3,
+    "timezone": "America/New_York"
+   }
+  },
+  {
+   "id": "1003",
+   "name": "Sample Old Test Campaign",
+   "status": "N",
+   "last_call_date": {
+    "date": "2029-11-02 10:00:00.000000",
+    "timezone_type": 3,
+    "timezone": "America/New_York"
+   }
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "offset": 0,
+ "limit": 20,
+ "total": 2,
+ "results": [
+  {
+   "id": "c1",
+   "lead_id": "7004",
+   "list_id": "5001",
+   "campaign_id": "1001",
+   "status": "CALLBK",
+   "created_at": "2030-01-14 10:00:00",
+   "callback_time": "2030-01-15 14:00:00",
+   "user": "2001",
+   "recipient": "Personal",
+   "comments": "Asked for a call after lunch",
+   "stage": "PENDING",
+   "user_name": "Agent Alpha",
+   "campaign_name": "Sample Solar Outbound"
+  },
+  {
+   "id": "c2",
+   "lead_id": "7005",
+   "list_id": "5001",
+   "campaign_id": "1001",
+   "status": "CALLBK",
+   "callback_time": "2030-01-13 11:00:00",
+   "recipient": "System",
+   "stage": "PAST_DUE",
+   "campaign_name": "Sample Solar Outbound"
+  }
+ ]
+}

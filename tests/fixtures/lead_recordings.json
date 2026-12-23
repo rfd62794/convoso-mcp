@@ -1,0 +1,12 @@
+{
+ "entries": [
+  {
+   "recording_id": "rec1",
+   "lead_id": "7001",
+   "start_time": "2030-01-14 09:01:00",
+   "end_time": "2030-01-14 09:06:12",
+   "seconds": 312,
+   "url": "https://recordings.example.com/p/1.mp3"
+  }
+ ]
+}

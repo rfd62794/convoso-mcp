@@ -1,0 +1,12 @@
+{
+ "data": {
+  "2003": {
+   "user_id": "2003",
+   "name": "Agent Charlie",
+   "calls": 50,
+   "human_answered": 25,
+   "am": 5,
+   "others": 20
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "entries": [
+  {
+   "id": "e1",
+   "user_id": "2001",
+   "state": "READY",
+   "availability_code": "",
+   "campaign_id": "1001",
+   "event_epoch": 1894600000,
+   "event_sec": 600,
+   "created_at": "2030-01-14 09:00:00",
+   "user_name": "Agent Alpha",
+   "campaign_name": "Sample Solar Outbound",
+   "campaign_type": "OUTBOUND"
+  },
+  {
+   "id": "e2",
+   "user_id": "2001",
+   "state": "INCALL",
+   "campaign_id": "1001",
+   "event_sec": 900,
+   "created_at": "2030-01-14 09:10:00",
+   "user_name": "Agent Alpha"
+  },
+  {
+   "id": "e3",
+   "user_id": "2001",
+   "state": "PAUSED",
+   "availability_code": "LUNCH",
+   "campaign_id": "1001",
+   "event_sec": 1800,
+   "created_at": "2030-01-14 12:00:00",
+   "user_name": "Agent Alpha"
+  },
+  {
+   "id": "e4",
+   "user_id": "2002",
+   "state": "READY",
+   "campaign_id": "1001",
+   "event_sec": 300,
+   "created_at": "2030-01-14 09:05:00",
+   "user_name": "Agent Bravo"
+  }
+ ]
+}

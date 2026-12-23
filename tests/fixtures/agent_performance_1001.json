@@ -1,0 +1,36 @@
+{
+ "data": [
+  {
+   "user_id": "2001",
+   "name": "Agent Alpha",
+   "calls": 120,
+   "human_answered": 30,
+   "am": 40,
+   "others": 50,
+   "talk_sec": "01:10:00",
+   "wait_sec": "00:40:00",
+   "pause_sec": "00:20:00",
+   "wrap_sec": "00:10:00",
+   "total_time": "02:20:00",
+   "talk_sec_pt": 50.0,
+   "wait_sec_pt": 28.57,
+   "pause_sec_pt": 14.29,
+   "wrap_sec_pt": 7.14,
+   "call_type": "outbound"
+  },
+  {
+   "user_id": "2002",
+   "name": "Agent Bravo",
+   "calls": 80,
+   "human_answered": 10,
+   "am": 30,
+   "others": 40,
+   "talk_sec": "00:30:00",
+   "wait_sec": "00:50:00",
+   "pause_sec": "00:30:00",
+   "wrap_sec": "00:10:00",
+   "total_time": "02:00:00",
+   "call_type": "outbound"
+  }
+ ]
+}

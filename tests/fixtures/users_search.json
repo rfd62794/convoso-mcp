@@ -1,0 +1,28 @@
+[
+ {
+  "id": "2001",
+  "acl_access_profile": "agent",
+  "email": "alpha@example.com",
+  "first_name": "Agent",
+  "last_name": "Alpha",
+  "user_level": "agent",
+  "status": "active",
+  "local_gmt": "-5.00",
+  "connection_type": "softphone",
+  "extension": [
+   "8001"
+  ],
+  "last_login": "2030-01-14 08:58:00"
+ },
+ {
+  "id": "2005",
+  "acl_access_profile": "supervisor",
+  "email": "sup@example.com",
+  "first_name": "Sample",
+  "last_name": "Supervisor",
+  "user_level": "supervisor",
+  "status": "active",
+  "connection_type": "desk_phone",
+  "last_login": "2030-01-14 08:30:00"
+ }
+]
